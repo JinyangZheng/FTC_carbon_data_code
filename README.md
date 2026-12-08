@@ -8,7 +8,6 @@ The 11 folders contain 27 R scripts and data files.
 
 - Figures 2–4 and Supplementary Figures S4–S12 each have a plotting script and a matching `.rds` file. These 12 pairs are in `Fig_2`, `Fig_3_S5_S6`, `Fig_4_S9`, `Fig_S4`, `Fig_S7`, `Fig_S8`, `Fig_S10`, `Fig_S11`, and `Fig_S12`.
 - `Table_1` contains `Table_1_analysis.R` and `Table_1_data.rds`.
-- `FTC_model/Full_model.R` defines `Full_kernel()`, which simulates soil carbon pools and fluxes during freeze–thaw cycles.
 
 ## License and attribution
 
